@@ -1,0 +1,12 @@
+__pycache__/
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.venv/
+subsnitch-report.html
+subsnitch-demo-statement.csv
+*.svg
+# never commit real statements
+*.csv
+!examples/statement.csv

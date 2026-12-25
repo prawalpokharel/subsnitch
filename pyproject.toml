@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "subsnitch-cli"
+version = "0.1.0"
+description = "Find every recurring charge in your bank or card statement CSVs and what it costs you a year. Fully offline."
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "prawalpokharel" }]
+requires-python = ">=3.9"
+dependencies = []
+keywords = ["subscriptions", "bank statement", "csv", "personal finance", "offline", "privacy", "cli"]
+classifiers = [
+    "Environment :: Console",
+    "Intended Audience :: End Users/Desktop",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Topic :: Office/Business :: Financial",
+]
+
+[project.urls]
+Homepage = "https://github.com/prawalpokharel/subsnitch"
+Repository = "https://github.com/prawalpokharel/subsnitch"
+Issues = "https://github.com/prawalpokharel/subsnitch/issues"
+
+[project.optional-dependencies]
+dev = ["pytest>=7"]
+
+[project.scripts]
+subsnitch = "subsnitch.cli:main"
+subsnitch-cli = "subsnitch.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
